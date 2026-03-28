@@ -22,4 +22,7 @@ manager.CloseAll();
             Console.WriteLine("Done.");
         }
     }
+    // Second task
+    
+    
 }
