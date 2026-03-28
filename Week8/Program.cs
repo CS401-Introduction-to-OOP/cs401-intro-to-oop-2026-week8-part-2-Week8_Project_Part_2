@@ -9,20 +9,38 @@
             var manager = new ResourceManager<Resource>();
 
 // 1. Add resources to manager
-manager.Add(file);
+            manager.Add(file);
 // 2. Open all resources
-manager.OpenAll();
+            manager.OpenAll();
 // 3. Demonstrate using with one disposable resource
             using (var tFile = new FileResource("t.txt"))
             {
                 tFile.Open();
             }
+
 // 4. Close all resources
-manager.CloseAll();
+            manager.CloseAll();
             Console.WriteLine("Done.");
+
+            // Second task
+            // Value type demo
+            Point p1 = new Point { X = 1, Y = 2 };
+            Point p2 = p1;
+
+            p2.X = 11;//создаємо нову копію
+            p1.Print();
+            p2.Print();
+            Console.WriteLine();
+// Reference type demo
+            PointRef r1 = new PointRef { X = 1, Y = 2 };
+            PointRef r2 = r1;
+            //копіюється покликання 
+            r2.X = 11;
+            r1.Print(); //Виведе х=11, у=2
+            r2.Print(); //Виведе х=11, у=2
+            Console.WriteLine();
+// Boxing demo
+            BoxingTester.Test();
         }
     }
-    // Second task
-    
-    
 }
