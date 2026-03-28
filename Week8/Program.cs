@@ -7,7 +7,7 @@
             var file = new FileResource("report.txt");
             var network = new NetworkResource("api.company.local");
             var manager = new ResourceManager<Resource>();
-// TODO:
+
 // 1. Add resources to manager
 manager.Add(file);
 // 2. Open all resources
