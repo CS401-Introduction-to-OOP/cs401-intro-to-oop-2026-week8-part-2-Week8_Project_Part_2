@@ -2,8 +2,8 @@
 
 public class PointRef
 {
-    private int X;
-    private int Y;
+    public int X;
+    public int Y;
 
     public PointRef(int x, int y)
     {
