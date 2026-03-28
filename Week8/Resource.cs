@@ -2,8 +2,16 @@
 
 public abstract class Resource
 {
-    private string Name;
-    private bool IsOpen;
+    protected string Name;
+    protected bool IsOpen;
+    
+    public Resource(string name, bool isOpen)
+    {
+        Name = name;
+        IsOpen = isOpen;
+    }
+    
     public abstract void Open();
+    
     public abstract void Close();
 }
