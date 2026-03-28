@@ -13,10 +13,9 @@ public class NetworkResource:Resource, IDisposable
         if (!IsOpen)
         {
             Console.WriteLine($"Name: {Name} is connected.");
-            IsOpen = true; 
+            IsOpen = true;
         }
-        throw new NotImplementedException();
-        
+
     }
 
     public override void Close()
@@ -26,7 +25,6 @@ public class NetworkResource:Resource, IDisposable
             Console.WriteLine($"Name: {Name} is disconnected.");
             IsOpen = false;
         }
-        throw new NotImplementedException();
 
     }
 
@@ -34,6 +32,5 @@ public class NetworkResource:Resource, IDisposable
     {
         Close();
         Console.WriteLine($"Name: {Name} disposed.");
-        throw new NotImplementedException();
     }
 }

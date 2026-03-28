@@ -13,7 +13,6 @@ public class FileResource: Resource, IDisposable
             Console.WriteLine($"Name: {Name} is opened.");
             IsOpen = true; 
         }
-        throw new NotImplementedException();
 
     }
 
@@ -24,7 +23,6 @@ public class FileResource: Resource, IDisposable
             Console.WriteLine($"Name: {Name} is closed.");
             IsOpen = false;
         }
-        throw new NotImplementedException();
 
 
     }
@@ -33,7 +31,6 @@ public class FileResource: Resource, IDisposable
     {
       Close();
       Console.WriteLine($"Name: {Name} disposed.");
-      throw new NotImplementedException();
 
     }
 }
