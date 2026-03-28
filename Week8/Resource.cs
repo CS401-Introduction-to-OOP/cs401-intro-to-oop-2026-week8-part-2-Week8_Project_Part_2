@@ -3,7 +3,7 @@
 public abstract class Resource
 {
     protected string Name;
-    protected bool IsOpen;
+    protected bool IsOpen = false;
     
     public Resource(string name, bool isOpen)
     {
