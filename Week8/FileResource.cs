@@ -13,7 +13,8 @@ public class FileResource: Resource, IDisposable
             Console.WriteLine($"Name: {Name} is opened.");
             IsOpen = true; 
         }
-        
+        throw new NotImplementedException();
+
     }
 
     public override void Close()
@@ -23,11 +24,16 @@ public class FileResource: Resource, IDisposable
             Console.WriteLine($"Name: {Name} is closed.");
             IsOpen = false;
         }
+        throw new NotImplementedException();
+
+
     }
 
     public void Dispose()
     {
       Close();
       Console.WriteLine($"Name: {Name} disposed.");
+      throw new NotImplementedException();
+
     }
 }

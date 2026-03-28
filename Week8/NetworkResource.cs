@@ -1,4 +1,6 @@
-﻿namespace Week8;
+﻿using System.Net.NetworkInformation;
+
+namespace Week8;
 
 public class NetworkResource:Resource, IDisposable
 {
@@ -13,6 +15,7 @@ public class NetworkResource:Resource, IDisposable
             Console.WriteLine($"Name: {Name} is connected.");
             IsOpen = true; 
         }
+        throw new NotImplementedException();
         
     }
 
@@ -23,11 +26,14 @@ public class NetworkResource:Resource, IDisposable
             Console.WriteLine($"Name: {Name} is disconnected.");
             IsOpen = false;
         }
+        throw new NotImplementedException();
+
     }
 
     public void Dispose()
     {
         Close();
         Console.WriteLine($"Name: {Name} disposed.");
+        throw new NotImplementedException();
     }
 }
